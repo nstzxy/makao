@@ -20,6 +20,7 @@ Read before working: `context/company.md` (product, audience, pricing, market) a
 | Live prototype to share | Artifact (skill `prototype`): single HTML, DS tokens (Noto Sans, `#4f4fee`, `#313859`), only real content |
 | Idea for the CEO | Idea brief in chat (skill `pitch`); Doc artifact to share; slides only if I ask |
 | Research / competitor scan / data | Skill `research`; Doc artifact with sources |
+| Competitors + UX audit of one product/satellite | Skill `benchmark`; Doc artifact with matrix and sources |
 
 **Don't create files in this repo** for deliverables (no .md reports, no app scaffolds) unless I ask. Scratch work goes in the scratchpad. The repo only changes when we improve `CLAUDE.md`, `context/` or skills.
 
@@ -29,6 +30,7 @@ Read before working: `context/company.md` (product, audience, pricing, market) a
 - `copy-pl`: short, warm, consistent Polish copy and typography; states parent vs student tone with arguments.
 - `pitch`: idea → decision-ready brief for the CEO (problem, evidence, options, recommendation, conversion impact, cost, ask).
 - `prototype`: Figma frame → shareable clickable HTML artifact; real content, DS tokens.
+- `benchmark`: data baseline → same user tasks on competitors and on our product → gap matrix → ranked opportunities.
 - `research`: competitor scans, app-store reviews, live-site checks, GA4 data; synthesis with sources.
 - Also useful: `design:accessibility-review`, `design:user-research`, `design:research-synthesis`, `design:design-handoff`, `figma:figma-use` (required before `use_figma`).
 
