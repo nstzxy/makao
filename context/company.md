@@ -59,6 +59,7 @@ Sources: designer's input in past sessions (treated as truth) + public web resea
 | AI on the book page | — | yes |
 | Odrabiak (AI) | basic, cheaper LLM, daily limits | stronger LLM, no limits |
 | Satellites (checked 2026-10-11) | ustna: 20/50 niejawne + 20/50 EN sets, 1 of 5 common errors · arkusze: all CKE tasks, no zadania autorskie · fiszki: ~same as Premium · kartypracy: poziom Odkrywca only · konkursy, blog: no login, no difference | ustna: all sets + transkrypcja PRO · arkusze: zadania autorskie, Odrabiak PRO plan, per-task stats · fiszki: Odrabiak PRO · kartypracy: Mistrz, Ekspert, Wersja A/B |
+- **Do pobrania (/notatki) access (designer, 2026-12-07):** downloading needs a login. A logged-in Basic (free) user must also tick the e-mail marketing consent in the modal „Odblokuj notatki!” (one checkbox, „Zamknij” / „Zatwierdź”) before the notes unlock. Karty pracy have no rozwiązania (no answer keys).
 - Never: dark patterns, decoys, strikethrough fake prices, fake urgency. Savings must be honest and say what they compare to.
 
 ## Competitors
