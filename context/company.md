@@ -14,7 +14,8 @@ Sources: designer's input in past sessions (treated as truth) + public web resea
 ## Products
 - **Odrabiamy.pl (web) + app "Odrabiamy – pomoc w nauce"** (iOS / Android):
   - Rozwiązania krok po kroku written by teachers, mapped to specific Polish textbooks and pages (3 000+ books). This is the moat.
-  - **Kursy wideo**: 100+ courses (sprawdziany, E8, matura); **all of them are included in Premium** (designer, 2026-10-12).
+  - **Kursy wideo**: 100+ courses (sprawdziany, E8, matura); **all of them are included in Premium** (designer, 2026-10-12). **Courses are sold only through Premium, never one by one** (designer, 2026-12-09). The course API (`/api/v3/learnest/proxy/courses/{id}` › `offer`) still returns a per-course offer of 299 zł / 12 months (web) on e.g. Matura matematyka podstawowa; it is stale and must not surface in UI ⚠ ask engineering to remove it.
+  - Course API facts (2026-12-09, logged out): 106 courses (`?page[limit]=200`, default page = 10). A single course returns chapters (title, duration in seconds), lessons (name „1.1. …”, `access` standard/premium), authors (name, bio, avatarUrl), `benefits`, `courseInfo`. Matura matematyka podstawowa: 167 lessons, 24 chapters, ≈33 h, 1 free lesson („23.1. Wstęp do zadań dowodowych”). Intensywna Powtórka Maturalna exists for matematyka, polski, angielski (podstawowy), geografia and fizyka (rozszerzona).
   - Live offer page claims support in **20+ subjects** and that Premium works on computer, phone and tablet, on the web and in the app ✓ (odrabiamy.pl/oferta/dostep-premium, 2026-10-12).
   - Free notes, tests and worksheets.
   - **Odrabiak** AI assistant and **Odrabiak Pro** (grounded in textbook content; explains, grades the student's solution, quizzes; accepts photos).
