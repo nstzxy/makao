@@ -21,6 +21,7 @@ Read before working: `context/company.md` (product, audience, pricing, market) a
 | Idea for the CEO | Idea brief in chat (skill `pitch`); Doc artifact to share; slides only if I ask |
 | Research / competitor scan / data | Skill `research`; Doc artifact with sources |
 | Competitors + UX audit of one product/satellite | Skill `benchmark`; Doc artifact with matrix and sources |
+| Redesign of one product/satellite (goal → IA → SEO → design → test → handoff) | Skill `redesign`; one Doc artifact per redesign + Figma + prototype |
 
 **Don't create files in this repo** for deliverables (no .md reports, no app scaffolds) unless I ask. Scratch work goes in the scratchpad. The repo only changes when we improve `CLAUDE.md`, `context/` or skills.
 
@@ -31,6 +32,7 @@ Read before working: `context/company.md` (product, audience, pricing, market) a
 - `pitch`: idea → decision-ready brief for the CEO (problem, evidence, options, recommendation, conversion impact, cost, ask).
 - `prototype`: Figma frame → shareable clickable HTML artifact; real content, DS tokens.
 - `benchmark`: data baseline → same user tasks on competitors and on our product → gap matrix → ranked opportunities.
+- `redesign`: end-to-end product redesign in 8 phases with approval gates (brief, discovery + SEO baseline, strategy, IA + SEO architecture, concepts, design, validation, ship plan); chains the other skills and has an anti-generic check.
 - `research`: competitor scans, app-store reviews, live-site checks, GA4 data; synthesis with sources.
 - Also useful: `design:accessibility-review`, `design:user-research`, `design:research-synthesis`, `design:design-handoff`, `figma:figma-use` (required before `use_figma`).
 
