@@ -18,7 +18,7 @@ Sources: designer's input in past sessions (treated as truth) + public web resea
   - Course API facts (2026-12-09, logged out): 106 courses (`?page[limit]=200`, default page = 10). A single course returns chapters (title, duration in seconds), lessons (name „1.1. …”, `access` standard/premium), authors (name, bio, avatarUrl), `benefits`, `courseInfo`. Matura matematyka podstawowa: 167 lessons, 24 chapters, ≈33 h, 1 free lesson („23.1. Wstęp do zadań dowodowych”). Intensywna Powtórka Maturalna exists for matematyka, polski, angielski (podstawowy), geografia and fizyka (rozszerzona).
   - Live offer page claims support in **20+ subjects** and that Premium works on computer, phone and tablet, on the web and in the app ✓ (odrabiamy.pl/oferta/dostep-premium, 2026-10-12).
   - Free notes, tests and worksheets.
-  - **Odrabiak** AI assistant and **Odrabiak Pro** (grounded in textbook content; explains, grades the student's solution, quizzes; accepts photos).
+  - **Odrabiak** AI assistant and **Odrabiak Pro** (grounded in textbook content; explains, grades the student's solution, quizzes; accepts photos). Odrabiak Pro is also available inside courses (confirmed by the designer, 2026-12-14).
   - Textbook barcode scanner in the app.
 - **Satellites** (drive traffic → main site → Premium; one login and one Premium cover all):
   - ustna.odrabiamy.pl: symulator matury ustnej
