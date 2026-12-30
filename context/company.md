@@ -23,7 +23,7 @@ Sources: designer's input in past sessions (treated as truth) + public web resea
 - **Satellites** (drive traffic → main site → Premium; one login and one Premium cover all):
   - ustna.odrabiamy.pl: symulator matury ustnej
   - arkusze.odrabiamy.pl: Arkusze CKE; the top traffic satellite
-  - fiszki.odrabiamy.pl: fiszki do nauki ✓
+  - fiszki.odrabiamy.pl: fiszki do nauki ✓. Also textbook task solutions as short films (checked 2026-12-30, logged out): a light board that writes the solution in sync with a voice track, not a recorded video; the answer and the written steps are on the same page. The first film plays without login, the next one asks for a free account.
   - kartypracy.odrabiamy.pl: karty pracy ✓
   - konkursy.odrabiamy.pl: konkursy i stypendia
   - blog.odrabiamy.pl (no wiki link in the footer as of 2026-10-11)
