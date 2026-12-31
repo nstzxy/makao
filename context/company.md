@@ -23,7 +23,7 @@ Sources: designer's input in past sessions (treated as truth) + public web resea
 - **Satellites** (drive traffic → main site → Premium; one login and one Premium cover all):
   - ustna.odrabiamy.pl: symulator matury ustnej
   - arkusze.odrabiamy.pl: Arkusze CKE; the top traffic satellite
-  - fiszki.odrabiamy.pl: fiszki do nauki ✓. Also textbook task solutions as short films (checked 2026-12-30, logged out): a light board that writes the solution in sync with a voice track, not a recorded video; the answer and the written steps are on the same page. The first film plays without login, the next one asks for a free account.
+  - fiszki.odrabiamy.pl: fiszki do nauki ✓. Also textbook task solutions as short films (checked 2026-12-30, logged out): a light board that writes the solution in sync with a voice track, not a recorded video; the answer and the written steps are on the same page. The first film plays without login, the next one asks for a free account. Some textbooks also have topic lessons (6-9 min, same light-board player, e.g. „Lekcja 2 z 5 · 8 min” in set 4137): a guest sees the beginning, the whole lesson after signing in. Not every book has them: MATeMAtyka 4 has none (checked 2026-12-31).
   - kartypracy.odrabiamy.pl: karty pracy ✓
   - konkursy.odrabiamy.pl: konkursy i stypendia
   - blog.odrabiamy.pl (no wiki link in the footer as of 2026-10-11)
